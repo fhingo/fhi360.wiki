@@ -1,0 +1,4 @@
+[HIV Symptoms in men ](https://info.yes4me.net/hiv-symptoms-in-men/)Calls for Immediate Testing
+[HIV symptoms in men](https://info.yes4me.net/hiv-symptoms-in-men/) and women are almost same, except for some. The common symptoms of HIV include, fever, severe headaches, night sweats, and rashes. 
+HIV symptom specific to men, is getting ulcers on the penis. This occurs in the advanced stage, which leads to AIDS. You can prevent yourself from reaching this stage, by taking an early HIV test, and a good HIV treatment. Managing HIV is not too difficult, if treated timely. 
+Visit www.yes4me.net and take a risk assessment test. Book and appointment now with the nearby HIV center, and get treated for HIV. 
